@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#33235c">
+  <title>Kyle + Yuri — 07.07.2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Parisienne&display=swap');
+    :root{--ink:#2e2445;--plum:#3c245f;--violet:#7560ad;--lilac:#ede6f2;--cream:#fcf7ed;--gold:#ba9562;--dust:#9583a7;--line:rgba(83,54,110,.18);--paper:#fffaf1;--shadow:0 20px 55px rgba(65,42,82,.14)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"DM Sans",Arial,sans-serif;background:#f8f0e4;min-width:320px}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;background:radial-gradient(ellipse at center,transparent 49%,rgba(44,27,46,.17) 130%),linear-gradient(rgba(108,78,73,.025),rgba(108,78,73,.025));mix-blend-mode:multiply}.hidden{display:none!important}button,a,input{font:inherit}button{cursor:pointer}.shell{max-width:1420px;margin:auto;padding:18px}.eyebrow{font-size:11px;line-height:1.4;letter-spacing:.22em;font-weight:700;text-transform:uppercase;margin:0 0 14px}.btn,.back{border:1px solid rgba(255,250,241,.62);border-radius:999px;min-height:52px;padding:0 20px;font-weight:700;font-size:15px;color:#fff;background:rgba(255,255,255,.11);backdrop-filter:blur(7px);transition:.2s transform,.2s box-shadow}.btn:hover,.back:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(39,22,54,.2)}.btn.primary{border:1px solid rgba(255,236,194,.6);background:linear-gradient(110deg,#5b397b,#8b6b9d);color:#fff}.btn.cream{border-color:rgba(100,70,84,.18);background:#fff9ed;color:#4a2f57}.entry-gate{min-height:100svh;display:grid;place-items:center;padding:26px;background-color:#38235f;background-image:linear-gradient(90deg,rgba(39,23,73,.84),rgba(70,40,114,.73) 51%,rgba(127,170,206,.28)),url('hug.jpeg');background-position:center,78% center;background-size:cover,contain;background-repeat:no-repeat;position:relative;overflow:hidden}.entry-gate:before{content:"";position:absolute;inset:18px;border:1px solid rgba(255,245,229,.35);border-radius:28px;pointer-events:none}.gate-card{width:min(100%,920px);padding:clamp(38px,7vw,80px);text-align:left;color:#fff;position:relative;text-shadow:0 2px 25px rgba(25,12,48,.42)}.gate-card .eyebrow{color:#fff4e7}.gate-card h1,.hero h1,.section-title,.dialog h3,.guest-title,.host-title{font-family:"Playfair Display",Georgia,serif}.gate-card h1{font-size:clamp(70px,12vw,157px);letter-spacing:-.08em;line-height:.75;margin:0;max-width:620px}.gate-card h1 .gate-yuri{display:block;font-size:1.16em;font-style:italic;margin-left:.22em}.gate-card h1 .plus{display:inline-block;font-family:Georgia,serif;font-size:.67em;vertical-align:.2em;margin-left:.08em;font-weight:400}.gate-quote{font-family:"Playfair Display",Georgia,serif;font-size:clamp(20px,2.7vw,31px);font-style:italic;margin:32px 0 39px;max-width:740px}.entry-actions{display:flex;gap:12px;flex-wrap:wrap}
+    #home{display:none}.hero{position:relative;min-height:min(900px,94svh);border-radius:36px;overflow:hidden;isolation:isolate;background:linear-gradient(112deg,#2d1f61 0%,#563b92 47%,#6b9bba 100%)}.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 83% 20%,rgba(255,233,197,.17),transparent 17rem),linear-gradient(90deg,rgba(19,11,49,.15),transparent 65%),radial-gradient(ellipse at center,transparent 42%,rgba(28,15,44,.22) 110%);z-index:-1}.hero-photo{position:absolute;right:0;bottom:0;width:min(55%,730px);height:100%;object-fit:contain;object-position:center center;z-index:-2;background:linear-gradient(135deg,rgba(67,42,102,.22),rgba(178,196,210,.16));filter:saturate(.86) contrast(.98) sepia(.06)}.hero-copy{position:relative;z-index:2;color:#fff;padding:clamp(38px,6vw,84px);padding-right:min(52%,680px);text-shadow:0 2px 24px rgba(27,16,57,.38)}.hero .eyebrow{color:#fff5e7}.hero h1{font-size:clamp(77px,10.5vw,156px);letter-spacing:-.08em;line-height:.75;margin:0}.hero h1 span{display:block}.hero h1 .name-yuri{font-size:1.17em;font-style:italic;margin-left:.17em}.hero h1 .plus{display:inline-block;font-family:Georgia,serif;font-weight:400;font-size:.68em;vertical-align:.19em;margin-left:.08em}.hero .quote{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(20px,2.2vw,31px);line-height:1.28;margin:29px 0}.details{display:flex;gap:10px;flex-wrap:wrap}.pill{border:1px solid rgba(255,249,238,.55);border-radius:999px;padding:9px 15px;background:rgba(255,255,255,.1);backdrop-filter:blur(4px);font-weight:600}
+    .intro{padding:84px 18px 46px;text-align:center;max-width:980px;margin:auto}.script{font-family:"Parisienne",cursive;font-size:clamp(55px,8vw,110px);line-height:.55;color:#745270;margin:0}.intro h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(46px,7vw,84px);letter-spacing:-.06em;line-height:.88;margin:21px 0 13px}.intro p{max-width:700px;margin:0 auto;color:#695b70;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:21px;line-height:1.45}.mini-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:26px}.mini-actions .btn{color:#503460;border-color:var(--line);background:#fff9ef;box-shadow:0 8px 20px rgba(69,41,74,.06)}
+    .venue{max-width:1240px;margin:28px auto 78px;display:grid;grid-template-columns:1fr 1.1fr;gap:34px;align-items:center;padding:32px;border:1px solid var(--line);border-radius:34px;background:linear-gradient(135deg,rgba(255,251,244,.92),rgba(239,227,243,.88));box-shadow:var(--shadow)}.venue h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(45px,6vw,79px);letter-spacing:-.06em;line-height:.86;margin:.08em 0 .24em}.venue p{font-size:18px;line-height:1.5;margin:0;color:#5f4c65;font-weight:600}.directions{display:inline-block;margin-top:16px;color:#6b4778;font-weight:700;text-decoration:none;border-bottom:1px solid #b8a0a5;padding-bottom:3px}.map-wrap{display:block;position:relative;min-height:320px;overflow:hidden;border-radius:25px;box-shadow:0 12px 28px rgba(67,44,61,.14);background:#ded6cf}.map-wrap:after{content:"";position:absolute;inset:0;border:1px solid rgba(75,48,62,.15);border-radius:25px;pointer-events:none}.map-wrap img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:contain;object-position:center;background:#ddd7cf;filter:saturate(.7) sepia(.16) contrast(.96)}
+    .couple-gallery{max-width:1240px;margin:0 auto 78px;padding:0 10px}.section-heading{text-align:center;margin-bottom:25px}.section-heading .script{font-size:64px}.section-title{font-size:clamp(43px,6vw,74px);letter-spacing:-.06em;line-height:.95;margin:7px 0 0}.couple-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:220px;gap:14px}.couple-card{position:relative;border:0;border-radius:20px;overflow:hidden;padding:0;background:#ddd;box-shadow:0 9px 20px rgba(69,42,58,.10)}.couple-card.big{grid-row:span 2}.couple-card.tall{grid-row:span 2}.couple-card.wide{grid-column:span 2}.couple-card img{width:100%;height:100%;object-fit:cover;object-position:center center;display:block;filter:saturate(.81) sepia(.12) contrast(.96);transition:transform .35s}.couple-card.contain img{object-fit:contain;background:#30213c}.couple-card:hover img{transform:scale(1.035)}.couple-card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 58%,rgba(30,18,33,.58));pointer-events:none}.photo-caption{position:absolute;left:15px;right:15px;bottom:13px;text-align:left;color:#fff;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:18px;z-index:1;text-shadow:0 2px 8px rgba(0,0,0,.35)}
+    .shared{max-width:1240px;margin:0 auto 92px;padding:clamp(24px,4vw,44px);border-radius:34px;border:1px solid rgba(103,73,94,.17);background:linear-gradient(135deg,#fffaf1,#f0e3ea);box-shadow:var(--shadow)}.shared-top{display:flex;align-items:end;justify-content:space-between;gap:24px;flex-wrap:wrap}.shared h3{font-family:"Playfair Display",Georgia,serif;font-size:clamp(42px,6vw,72px);letter-spacing:-.06em;line-height:.9;margin:0}.shared p{margin:11px 0 0;color:#64536c;max-width:650px;font-size:16px}.sync-dot{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:9px 12px;background:#fffaf1;border:1px solid var(--line);font-size:13px;font-weight:700;color:#5b4764}.sync-dot i{width:8px;height:8px;border-radius:50%;background:#a17f53;display:block}.sync-dot.live i{background:#5a9c71;box-shadow:0 0 0 5px rgba(90,156,113,.12)}.memory-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;margin-top:27px}.empty-memories{border:1px dashed rgba(104,73,99,.33);border-radius:20px;padding:31px;text-align:center;color:#6b5b70;background:rgba(255,255,255,.45);grid-column:1/-1}.memory-card{position:relative;background:#fffdf8;border:1px solid rgba(89,60,86,.14);border-radius:18px;overflow:hidden;box-shadow:0 8px 17px rgba(68,43,62,.08)}.memory-card img,.memory-card video{display:block;width:100%;height:210px;object-fit:cover;background:#e8dde0}.memory-card .card-info{padding:11px 12px 13px}.memory-card p{margin:0;font-size:13px;line-height:1.35}.memory-card b{color:#664876}.memory-card .delete-memory{position:absolute;right:9px;top:9px;border:0;width:34px;height:34px;border-radius:50%;background:rgba(55,31,51,.76);color:#fff;font-size:20px;line-height:1}.memory-card .download-memory{position:absolute;left:9px;top:9px;border:0;border-radius:999px;padding:8px 10px;background:rgba(255,255,255,.88);color:#4e3459;text-decoration:none;font-weight:700;font-size:12px}
+    .app-page{display:none;min-height:100svh;padding:20px;background:linear-gradient(145deg,#fcf4e8,#ece2f0)}.app-page.active{display:block}.appbar{max-width:1140px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-family:"Playfair Display",Georgia,serif;color:#422554;font-weight:700;font-size:28px}.brand em{font-size:1.22em}.appbar .back{color:#533667;background:#fffaf0;border-color:var(--line);min-height:43px}.portal{max-width:1040px;margin:47px auto 0;text-align:center}.guest-title,.host-title{font-size:clamp(48px,9vw,90px);letter-spacing:-.06em;line-height:.9;margin:0 0 15px}.portal>p{font-size:18px;color:#66556a;margin:0}.portal-card,.bingo-section,.host-panel{margin-top:28px;text-align:left;background:rgba(255,252,246,.87);border:1px solid rgba(99,68,97,.17);border-radius:28px;padding:26px;box-shadow:0 14px 32px rgba(69,42,61,.09)}.portal-card h3,.bingo-heading h3,.host-panel h3{font-family:"Playfair Display",Georgia,serif;font-size:31px;letter-spacing:-.035em;margin:0 0 10px}.upload-row{display:flex;gap:11px;align-items:center;flex-wrap:wrap}.filebtn{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(110deg,#5e3c7e,#9a7298);color:#fff;border:1px solid rgba(255,240,218,.48);border-radius:999px;padding:13px 18px;font-weight:700;cursor:pointer}.filebtn input{display:none}.upload-note{font-size:14px;color:#735f70}.guest-memory-strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:13px;margin-top:20px}.guest-memory-strip .memory-card img,.guest-memory-strip .memory-card video{height:150px}.bingo-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;flex-wrap:wrap}.bingo-heading p{font-size:14px!important;margin:0!important}.bingo-board{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:18px}.bingo-cell{aspect-ratio:1;border:1px solid #cbbad0;border-radius:14px;background:rgba(255,255,255,.63);color:#503562;padding:7px;font-size:clamp(10px,1.7vw,14px);line-height:1.15;text-align:left;font-weight:700;position:relative}.bingo-cell.done{color:#fff;border-color:transparent;background:linear-gradient(135deg,#68458e,#a07096)}.bingo-cell.done:after{content:"✦";position:absolute;right:7px;top:5px;font-size:14px}.host-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.host-panel p,.host-panel li{color:#66546a;line-height:1.45}.host-panel ul{margin:0;padding-left:20px}.danger{border:0;border-radius:999px;background:#5c3347;color:#fff;padding:12px 16px;font-weight:700}.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(37,23,44,.64);backdrop-filter:blur(10px);z-index:30}.modal.open{display:flex}.dialog{position:relative;width:min(100%,520px);border-radius:29px;padding:clamp(27px,6vw,50px);background:linear-gradient(145deg,#fffaf0,#eee0eb);box-shadow:0 24px 75px rgba(25,14,32,.45);border:1px solid rgba(255,255,255,.77);text-align:center;overflow:hidden}.dialog:before{content:"✦";position:absolute;left:17px;top:2px;color:#a8829f;font-size:55px;opacity:.7}.dialog h3{font-size:46px;line-height:1;letter-spacing:-.05em;margin:0 0 14px}.dialog p{font-size:16px;line-height:1.5;color:#625268;margin:0 0 20px}.dialog input{width:100%;border:1px solid #d3bdcc;background:#fffdf9;border-radius:14px;padding:16px;outline:none;font-size:17px;color:var(--ink);margin-bottom:13px}.dialog input:focus{box-shadow:0 0 0 4px rgba(123,85,130,.14);border-color:#8c638d}.dialog .btn{width:100%;min-height:54px}.close{position:absolute;right:15px;top:14px;border:0;background:transparent;color:#674b66;font-size:29px;line-height:1;padding:5px 8px;z-index:2}.toast{position:fixed;right:18px;bottom:18px;max-width:380px;background:#3e294c;color:#fff;border-radius:17px;padding:14px 17px;box-shadow:0 14px 35px rgba(38,22,45,.28);z-index:80;opacity:0;transform:translateY(15px);pointer-events:none;transition:.25s}.toast.show{opacity:1;transform:none}.photo-dialog{width:min(100%,920px);padding:11px;background:#211727}.photo-dialog img,.photo-dialog video{max-height:77svh;width:100%;object-fit:contain;display:block;border-radius:19px;background:#201526}.photo-dialog .download-full{margin:12px 6px 4px;display:inline-flex;align-items:center;justify-content:center;min-height:47px;text-decoration:none}.photo-actions{display:flex;gap:9px;align-items:center;justify-content:center;flex-wrap:wrap;margin:12px 6px 4px}.photo-actions .download-full{margin:0}.photo-actions .remove-full{margin:0;min-height:47px;border:1px solid rgba(255,222,222,.42);background:#6a354b;color:#fff}.photo-actions .remove-full:hover{box-shadow:0 9px 22px rgba(0,0,0,.25)}.photo-frame{position:relative}.photo-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border:1px solid rgba(255,255,255,.42);border-radius:50%;background:rgba(28,18,35,.64);color:#fff;font-size:34px;line-height:1;display:flex;align-items:center;justify-content:center;z-index:3;backdrop-filter:blur(6px)}.photo-nav:hover{background:rgba(72,48,86,.82)}.photo-nav.prev{left:13px}.photo-nav.next{right:13px}.photo-nav.hidden{display:none!important}@media(max-width:800px){.photo-nav{width:40px;height:40px;font-size:28px}.photo-nav.prev{left:8px}.photo-nav.next{right:8px}}
+    @media(max-width:800px){.shell{padding:0}.hero{border-radius:0;min-height:860px}.hero-photo{width:100%;height:55%;opacity:.64;object-fit:contain;object-position:center center}.hero-copy{padding:42px 27px 44px;min-height:860px;display:flex;flex-direction:column;justify-content:flex-end}.venue{grid-template-columns:1fr;padding:24px;margin-left:14px;margin-right:14px}.map-wrap{min-height:250px}.couple-gallery{padding:0 14px}.couple-grid{grid-template-columns:1fr 1fr;grid-auto-rows:190px}.couple-card.big{grid-column:span 2}.shared{border-radius:0;margin-bottom:65px}.host-grid{grid-template-columns:1fr}.entry-gate{background-position:65% center}.gate-card{padding:40px 18px}.bingo-cell{padding:5px}.app-page{padding:15px}.appbar{align-items:flex-start}.appbar .back{padding:0 13px;font-size:13px}.portal{margin-top:36px}.guest-memory-strip{grid-template-columns:repeat(2,1fr)}}
+
+    /* Natural-height memory wall + cobalt/lilac florals */
+    body{background-color:#f8f0e4;background-image:radial-gradient(circle at 11% 18%,rgba(103,69,181,.10) 0 3px,transparent 4px),radial-gradient(circle at 87% 72%,rgba(12,62,180,.09) 0 4px,transparent 5px),linear-gradient(145deg,#fbf4e9,#f2e9f6 52%,#edf1fb)}
+    .intro,.couple-gallery,.bingo-section{position:relative;isolation:isolate}
+    .intro:before,.couple-gallery:before,.bingo-section:before,.bingo-section:after{position:absolute;z-index:0;pointer-events:none;font-family:Georgia,serif;line-height:1;letter-spacing:.08em;filter:drop-shadow(0 8px 10px rgba(54,34,105,.12))}
+    .intro>* ,.couple-gallery>* ,.bingo-section>*{position:relative;z-index:1}
+    .intro:before{content:"✿  ❀  ✾";font-size:clamp(44px,7vw,92px);color:rgba(83,45,168,.62);left:-4vw;top:18px;transform:rotate(-14deg)}
+    .couple-gallery:before{content:"❀  ✿  ❀";font-size:clamp(46px,7vw,95px);color:rgba(19,64,187,.52);right:-5vw;top:25%;transform:rotate(18deg)}
+    .bingo-section:before{content:"✿";font-size:82px;color:rgba(91,48,171,.56);left:-18px;top:-31px;transform:rotate(-16deg)}
+    .bingo-section:after{content:"❀";font-size:92px;color:rgba(16,61,184,.52);right:-13px;bottom:-39px;transform:rotate(16deg)}
+    .couple-grid{display:block;columns:3 260px;column-gap:14px;grid-auto-rows:auto}
+    .couple-card,.couple-card.big,.couple-card.tall,.couple-card.wide{display:inline-block;width:100%;margin:0 0 14px;break-inside:avoid;grid-column:auto;grid-row:auto;vertical-align:top}
+    .couple-card img,.couple-card.contain img{width:100%;height:auto;display:block;object-fit:contain;background:transparent}
+    .bingo-cell{display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;overflow:hidden;background:rgba(255,255,255,.74);transition:transform .2s ease,box-shadow .2s ease}
+    .bingo-cell:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(52,32,91,.15)}
+    .bingo-cell .bingo-label{position:relative;z-index:1;max-width:100%;text-align:center}
+    .bingo-cell .bingo-add{display:block;position:absolute;right:7px;bottom:6px;font-size:10px;line-height:1;color:#6f5e83;opacity:.88;font-weight:700}
+    .bingo-cell.has-photo{border-color:#6a45a0;background:#2c1d57;color:#fff}
+    .bingo-cell.has-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.62) saturate(.88)}
+    .bingo-cell.has-photo .bingo-label{padding:5px 7px;border-radius:10px;background:rgba(39,22,69,.52);text-shadow:0 1px 6px rgba(0,0,0,.55)}
+    .bingo-cell.has-photo .bingo-add{color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.55)}
+    .bingo-file-input{display:none}
+    @media(max-width:800px){.couple-grid{columns:2 150px;column-gap:12px}.couple-card,.couple-card.big,.couple-card.tall,.couple-card.wide{margin-bottom:12px}.intro:before{left:-20px}.couple-gallery:before{right:-28px}.bingo-section:before{font-size:57px;left:-4px}.bingo-section:after{font-size:63px;right:-4px}}
+
+
+    /* Final mobile polish and guest removal controls */
+    .venue-text{grid-template-columns:1fr;max-width:760px}
+    .memory-card .delete-memory{z-index:3;width:auto;min-width:34px;padding:0 10px;font-size:12px;font-weight:700}
+    .deleted-memory-grid{margin-top:18px}.deleted-memory-grid .memory-card{opacity:.78}
+    @media(max-width:800px){
+      .hero{min-height:100svh;border-radius:0}
+      .hero-photo{inset:0;width:100%;height:100%;opacity:.84;object-fit:cover;object-position:center center}
+      .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,13,56,.20),rgba(25,14,55,.74) 72%,rgba(19,11,46,.88));z-index:-1}
+      .hero-copy{min-height:100svh;padding:36px 24px 42px;justify-content:flex-end}
+      .hero h1{font-size:clamp(66px,22vw,97px);line-height:.78}
+      .hero .quote{font-size:21px;max-width:290px;margin:24px 0}
+      .intro{padding:62px 21px 38px}.intro h2{font-size:49px;line-height:.94}
+      .venue-text{margin:15px 14px 58px;padding:27px 24px;border-radius:28px}
+      .venue h2{font-size:54px}.directions{font-size:18px}
+      .app-page{padding:12px 12px 30px}.portal{margin-top:28px}.portal>p{font-size:16px;line-height:1.5}
+      .portal-card,.bingo-section{padding:23px 18px;border-radius:25px}
+      .bingo-heading{align-items:flex-start}.bingo-heading h3{font-size:38px}.bingo-heading p{font-size:16px!important;line-height:1.45}
+      .bingo-heading .back{width:100%;margin-top:4px}
+      .bingo-board{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+      .bingo-cell{aspect-ratio:auto;min-height:122px;padding:14px 12px;border-radius:18px;font-size:16px;line-height:1.16}
+      .bingo-cell .bingo-add{right:12px;bottom:10px;font-size:11px}
+      .bingo-cell.done:after{right:10px;top:9px;font-size:17px}
+      .guest-memory-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .memory-card .delete-memory{min-height:34px;right:8px;top:8px;padding:0 9px}
+    }
+
+  
+    /* Stable hero loading + true wedding scavenger-hunt bingo */
+    html,body{width:100%;max-width:100%;overflow-x:hidden}
+    .shell{width:100%;overflow:hidden}
+    .hero{width:100%;max-width:100%;contain:layout paint}
+    .hero-photo{display:block;max-width:100%;transform:translateZ(0);will-change:opacity}
+    .bingo-section{overflow:hidden}
+    .bingo-kicker{margin:3px 0 0;color:#705781;font-size:13px;font-weight:700;letter-spacing:.04em}
+    .bingo-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+    .bingo-progress{padding:8px 11px;border:1px solid var(--line);border-radius:999px;background:#fffaf1;color:#5c456c;font-size:12px;font-weight:700}
+    .bingo-letters{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:20px 0 8px}
+    .bingo-letters span{display:flex;align-items:center;justify-content:center;aspect-ratio:1;border-radius:12px;background:linear-gradient(135deg,#4c2e72,#7361a4);color:#fff;font-family:"Playfair Display",Georgia,serif;font-size:clamp(18px,2.7vw,28px);font-weight:700;box-shadow:0 7px 16px rgba(62,35,94,.16)}
+    .bingo-board{margin-top:0}
+    .bingo-cell{border-radius:12px}
+    .bingo-cell.free-space{background:linear-gradient(135deg,#6c458c,#2f4e9b);color:#fff;border-color:transparent}
+    .bingo-cell.free-space .bingo-label{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:1.08em}
+    .bingo-cell.free-space .bingo-add{display:none}
+    .bingo-cell.free-space:after{content:"✦";position:absolute;right:7px;top:5px;font-size:14px}
+    @media(max-width:800px){
+      .hero{width:100vw;max-width:100vw;min-height:100svh}
+      .hero-photo{width:100vw!important;max-width:100vw!important;height:100%!important;left:0;right:auto;object-position:50% 42%}
+      .hero-copy{width:100%;max-width:100%;overflow-wrap:anywhere}
+      .bingo-letters{gap:5px;margin:17px 0 5px}
+      .bingo-letters span{border-radius:8px;font-size:18px}
+      .bingo-board{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+      .bingo-cell{aspect-ratio:1;min-height:0;padding:5px 3px;border-radius:9px;font-size:clamp(8px,2.45vw,11px);line-height:1.03}
+      .bingo-cell .bingo-add{right:4px;bottom:4px;font-size:7px}
+      .bingo-cell.done:after,.bingo-cell.free-space:after{right:4px;top:3px;font-size:10px}
+      .bingo-cell.has-photo .bingo-label{padding:3px 2px;border-radius:5px}
+      .bingo-tools{width:100%;align-items:stretch}
+      .bingo-progress{flex:1;text-align:center}
+      .bingo-heading .back{width:auto;margin-top:0}
+    }
+
+  
+    /* Keeper bulk download tools */
+    .host-download-panel{grid-column:1/-1}.host-download-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0 4px}.host-download-tools .danger{background:#5d3a71}.host-select-note{font-size:14px;color:#6c596e;margin-left:auto}.host-memory-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:18px}.host-memory-choice{position:relative;border:1px solid rgba(89,60,86,.14);border-radius:18px;overflow:hidden;background:#fffdf8;box-shadow:0 8px 17px rgba(68,43,62,.08);cursor:pointer;text-align:left;padding:0}.host-memory-choice.selected{outline:3px solid rgba(92,61,144,.55);outline-offset:2px}.host-memory-choice img,.host-memory-choice video{display:block;width:100%;height:160px;object-fit:cover;background:#e8dde0}.host-memory-choice .choice-info{padding:10px 11px 12px;font-size:12px;color:#65536a}.host-memory-choice .choice-check{position:absolute;right:9px;top:9px;width:29px;height:29px;border-radius:50%;border:2px solid #fff;background:rgba(39,23,58,.72);color:#fff;display:grid;place-items:center;font-weight:700;z-index:2}.host-memory-choice.selected .choice-check{background:#5c3b82}.host-memory-choice .choice-check span{opacity:0}.host-memory-choice.selected .choice-check span{opacity:1}@media(max-width:800px){.host-select-note{width:100%;margin-left:0}.host-memory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+  </style>
+</head>
+<body>
+  <section id="entryGate" class="entry-gate">
+    <div class="gate-card">
+      <p class="eyebrow">The DeShasier Wedding · 07.07.2026</p>
+      <h1>Kyle <span class="plus">+</span><span class="gate-yuri">Yuri</span></h1>
+      <p class="gate-quote">“I have found the one whom my soul loves.”</p>
+      <div class="entry-actions"><button class="btn primary" id="guestBtn">Enter as a guest</button><button class="btn" id="keeperBtn">Keeper’s studio</button></div>
+    </div>
+  </section>
+
+  <main id="home">
+    <div class="shell">
+      <section class="hero">
+        <img class="hero-photo" src="hug.jpeg" alt="Kyle and Yuri embracing outdoors">
+        <div class="hero-copy">
+          <p class="eyebrow">The DeShasier Wedding · 07.07.2026</p>
+          <h1><span>Kyle <span class="plus">+</span></span><span class="name-yuri">Yuri</span></h1>
+          <p class="quote">“I have found the one whom my soul loves.”</p>
+          <div class="details"><span class="pill">July 7, 2026</span><span class="pill">Beulah, Michigan</span></div>
+        </div>
+      </section>
+      <section class="intro">
+        <p class="script">our forever begins</p>
+        <h2>A day for the story<br><em>we will keep telling.</em></h2>
+        <p>Come celebrate the love, laughter, tiny details, happy tears, and all the candid moments that make this day ours.</p>
+        <div class="mini-actions"><button class="btn cream" id="shareMemoryBtn">Share a memory</button><button class="btn cream hidden" id="backToBingoBtn">Back to my hunt</button></div>
+      </section>
+      <section class="venue venue-text">
+        <div><p class="eyebrow" style="color:#7a5d85">Come celebrate with us</p><h2>Where the magic happens.</h2><p>5595 Dair Mill Road<br>Beulah, Michigan</p><a class="directions" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=5595+Dair+Mill+Road+Beulah+Michigan">Open directions ↗</a></div>
+      </section>
+      <section class="couple-gallery" aria-label="Kyle and Yuri together">
+        <div class="section-heading"><p class="script">the little things</p><h2 class="section-title">A little bit of forever</h2></div>
+        <div class="couple-grid">
+          <button class="couple-card tall photo" data-src="hug.jpeg" data-type="image"><img src="hug.jpeg" alt="Kyle and Yuri hugging"><span class="photo-caption">Home is you</span></button>
+          <button class="couple-card wide photo" data-src="date-night.jpeg" data-type="image"><img src="date-night.jpeg" alt="Kyle and Yuri together on a date night"><span class="photo-caption">Date night</span></button>
+          <button class="couple-card photo" data-src="store.jpeg" data-type="image"><img src="store.jpeg" alt="Kyle and Yuri on an everyday adventure"><span class="photo-caption">The little things</span></button>
+          <button class="couple-card photo" data-src="parking-lot.jpeg" data-type="image"><img src="parking-lot.jpeg" alt="Kyle and Yuri together outside"><span class="photo-caption">Everyday magic</span></button>
+          <button class="couple-card photo" data-src="car.jpeg" data-type="image"><img src="car.jpeg" alt="Kyle and Yuri in the car"><span class="photo-caption">Going places</span></button>
+          <button class="couple-card wide photo" data-src="selfie-upright.jpeg" data-type="image"><img src="selfie-upright.jpeg" alt="Kyle and Yuri together"><span class="photo-caption">Always us</span></button>
+          <button class="couple-card photo" data-src="Weddingring.jpg" data-type="image"><img src="Weddingring.jpg" alt="Wedding ring detail"><span class="photo-caption">A promise</span></button>
+          <button class="couple-card photo" data-src="Weddingring2.jpg" data-type="image"><img src="Weddingring2.jpg" alt="Wedding ring detail"><span class="photo-caption">Forever</span></button>
+        </div>
+      </section>
+    </div>
+    <section class="shared" id="sharedMemories">
+      <div class="shared-top"><div><p class="eyebrow" style="color:#7a5d85">From the people we love</p><h3>Shared memories</h3><p>Every photo and video guests add appears here for everyone, in real time, once the wedding gallery is connected.</p></div><span class="sync-dot" id="syncState"><i></i><span>Gallery setup needed</span></span></div>
+      <div id="publicMemoryGrid" class="memory-grid"><div class="empty-memories">This is where everyone’s memories will appear together. The current page only previews uploads on the uploading phone, so a shared gallery service needs to be connected before guests arrive.</div></div>
+    </section>
+  </main>
+
+  <section id="guestPage" class="app-page" aria-live="polite">
+    <div class="appbar"><div class="brand">Kyle + <em>Yuri</em></div><button class="back" data-home>← Wedding page</button></div>
+    <div class="portal">
+      <p class="eyebrow" style="color:#745279">Cherished guest</p><h2 id="guestHello" class="guest-title">Let’s make memories.</h2><p>Every photo or video is labeled quietly with your name and, once connected, shared live on the wedding page.</p>
+      <div class="portal-card"><h3>Add a memory</h3><div class="upload-row"><label class="filebtn">Choose photo or video<input id="uploadInput" type="file" accept="image/*,video/*" multiple></label><span class="upload-note" id="uploadStatus">Ready when you are.</span></div><div id="guestMemoryStrip" class="guest-memory-strip"></div></div>
+      <section class="bingo-section" id="bingoAnchor" aria-label="Wedding photo scavenger hunt"><div class="bingo-heading"><div><h3>Wedding Photo Hunt</h3><p class="bingo-kicker">Find the little moments, then tuck a photo into each square.</p></div><div class="bingo-tools"><span class="bingo-progress" id="bingoProgress">0 of 24 found</span><button class="back" id="resetBingo">Start over</button></div></div><div class="bingo-board" id="bingoBoard"></div><input id="bingoPhotoInput" class="bingo-file-input" type="file" accept="image/*" capture="environment"></section>
+    </div>
+  </section>
+
+  <section id="hostPage" class="app-page" aria-live="polite">
+    <div class="appbar"><div class="brand">Kyle + <em>Yuri</em></div><button class="back" data-home>← Wedding page</button></div>
+    <div class="portal"><p class="eyebrow" style="color:#745279">Keeper’s studio</p><h2 id="keeperHello" class="host-title">Hold every little moment close.</h2><p>Use this space to review the shared gallery and see who removed anything from it.</p><div class="host-grid"><div class="host-panel"><h3>Live gallery</h3><p id="hostGalleryStatus">When the Supabase connection is added, every guest upload will arrive here and on the wedding page live.</p><button class="danger" id="refreshHostBtn">Refresh gallery</button></div><div class="host-panel"><h3>Deleted memories</h3><p>Removed uploads are kept here, out of the public gallery, with the guest or keeper who removed each one.</p><button class="danger" id="deletedBtn">Refresh deleted memories</button><div id="deletedMemoryGrid" class="memory-grid deleted-memory-grid"><div class="empty-memories">Deleted memories will appear here.</div></div></div><div class="host-panel host-download-panel"><h3>Save several memories</h3><p>Choose the photos or videos you would like to keep, then use one share sheet for the selected memories.</p><div class="host-download-tools"><button class="danger" id="selectAllHostMemories">Select all</button><button class="back" id="clearHostMemories">Clear selection</button><button class="danger" id="saveSelectedHostMemories">Save selected</button><span id="hostSelectionCount" class="host-select-note">0 selected</span></div><div id="hostDownloadGrid" class="host-memory-grid"><div class="empty-memories">The shared gallery will appear here.</div></div></div></div></div>
+  </section>
+
+  <div class="modal" id="guestModal" role="dialog" aria-modal="true" aria-labelledby="guestTitle"><div class="dialog"><button class="close" data-close aria-label="Close">×</button><h3 id="guestTitle">A little magic first ✦</h3><p id="guestGateMessage">Enter the wedding code, then add the name that should quietly appear beside your memories.</p><form id="guestForm"><div id="guestCodeWrap"><input id="guestCode" type="password" autocomplete="current-password" placeholder="Wedding code" maxlength="60"></div><input id="guestName" autocomplete="name" placeholder="Your name" required maxlength="60"><button class="btn primary" type="submit">Step into the celebration</button></form></div></div>
+  <div class="modal" id="keeperModal" role="dialog" aria-modal="true" aria-labelledby="keeperTitle"><div class="dialog"><button class="close" data-close aria-label="Close">×</button><h3 id="keeperTitle">Keeper of the love story ✦</h3><p>Enter the keeper passphrase and the name you would like shown in the studio.</p><form id="keeperForm"><input id="keeperCode" type="password" autocomplete="current-password" placeholder="Keeper passphrase" required><input id="keeperName" autocomplete="name" placeholder="Your name" required maxlength="60"><button class="btn primary" type="submit">Open the keeper’s studio</button></form></div></div>
+  <div class="modal" id="photoModal" role="dialog" aria-modal="true"><div class="dialog photo-dialog"><button class="close" data-close aria-label="Close" style="color:#fff">×</button><div class="photo-frame"><button id="prevPhoto" class="photo-nav prev hidden" type="button" aria-label="Previous photo">‹</button><div id="fullMedia"></div><button id="nextPhoto" class="photo-nav next hidden" type="button" aria-label="Next photo">›</button></div><div class="photo-actions"><button id="downloadPhoto" class="btn primary download-full" type="button">Save to Photos</button><button id="removePhoto" class="btn remove-full hidden" type="button">Remove from gallery</button></div></div></div>
+  <div class="toast" id="toast"></div>
+
+  <script type="module">
+    /*
+      REAL-TIME GALLERY SETUP — SUPABASE
+      1. Create a Supabase project, then paste the Project URL and Publishable/anon key below.
+      2. Run the SQL in SUPABASE_SETUP.md to make the wedding_memories table, storage bucket, RLS policies, and Realtime publication.
+      3. Guests sign in anonymously in the background. Their name is only used as the subtle credit beside uploads.
+      4. Never put a Supabase secret/service-role key in this webpage.
+    */
+    const supabaseConfig = {
+      url: "https://pqewaaqthlsgeerlcwpe.supabase.co",
+      publishableKey: "sb_publishable_QYdlCYgMHW4ctvOhuYjCPQ_DJBKvZ6_",
+      bucket: "wedding-memories" 
+    };
+    const hostPassphrase = 'ky2026forever'; // Keeper passphrase for this wedding website.
+    const guestPassphrase = 'ky4ever';
+    const bingoPrompts=['A happy tear','A wedding ring','Someone dancing','A big laugh','The cake','A toast in the air','A hug','A sweet kiss','A flower detail','The venue','Something purple','A best friend','FREE SPACE','A silly face','A selfie','A pair of shoes','A hand hold','A family photo','A dance floor moment','A sunset','A candid smile','A clink of glasses','A tiny detail','The newlyweds','A favorite memory']; const freeSpaceIndex=12;
+    const $=s=>document.querySelector(s); const entryGate=$('#entryGate'),home=$('#home'),guestPage=$('#guestPage'),hostPage=$('#hostPage');
+    const hasSupabaseConfig=Boolean(supabaseConfig.url && supabaseConfig.publishableKey && !supabaseConfig.url.includes('PASTE_YOUR') && !supabaseConfig.publishableKey.includes('PASTE_YOUR'));
+    let supabase=null, currentUser=null, realtimeChannel=null, galleryPoller=null, publicMemories=[], deletedMemories=[]; const selectedHostMemoryIds=new Set();
+    let lightboxItems=[], lightboxIndex=0;
+    function openModal(id){document.getElementById(id).classList.add('open');const input=document.querySelector('#'+id+' input');if(input)setTimeout(()=>input.focus(),90)}
+    function closeModals(){document.querySelectorAll('.modal.open').forEach(m=>m.classList.remove('open'))}
+    function toast(text){const t=$('#toast');t.textContent=text;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3900)}
+    function hideAllPages(){home.style.display='none';guestPage.classList.remove('active');hostPage.classList.remove('active')}
+    function enterWedding(){entryGate.classList.add('hidden');hideAllPages();home.style.display='block';window.scrollTo({top:0,behavior:'smooth'})}
+    function enterGuest(){entryGate.classList.add('hidden');hideAllPages();guestPage.classList.add('active');localStorage.setItem('kyleYuriLastRole','guest');const name=localStorage.getItem('kyleYuriGuestName')||'friend';$('#guestHello').textContent='Welcome, '+name+'.';window.scrollTo({top:0,behavior:'smooth'});renderBingo();renderGuestMemories()}
+    function hasGuestAccess(){return localStorage.getItem('kyleYuriGuestAccess')==='yes'}
+    function openGuestPortal(){const saved=localStorage.getItem('kyleYuriGuestName')||'';const cleared=hasGuestAccess();$('#guestName').value=saved;$('#guestCodeWrap').classList.toggle('hidden',cleared);$('#guestCode').required=!cleared;$('#guestCode').value='';$('#guestGateMessage').textContent=cleared?'Welcome back. Your name will stay quietly beside the memories you share.':'Enter the wedding code, then add the name that should quietly appear beside your memories.';openModal('guestModal')}
+    function enterHost(){entryGate.classList.add('hidden');hideAllPages();hostPage.classList.add('active');sessionStorage.setItem('kyleYuriLastRole','keeper');const keeperName=localStorage.getItem('kyleYuriKeeperName')||'keeper';const keeperHello=$('#keeperHello');if(keeperHello)keeperHello.textContent='Welcome, '+keeperName+'.';window.scrollTo({top:0,behavior:'smooth'});renderHostDownloadGallery();loadDeletedMemories()}
+    function restoreSavedExperience(){if(hasGuestAccess()&&localStorage.getItem('kyleYuriLastRole')==='guest'){enterGuest();return}if(isKeeper()&&sessionStorage.getItem('kyleYuriLastRole')==='keeper'){enterHost()}}
+    let activeBingoIndex=null;const bingoObjectUrls=[];
+    function bingoDb(){return new Promise((resolve,reject)=>{const request=indexedDB.open('kyleYuriBingoPhotos',1);request.onupgradeneeded=()=>request.result.createObjectStore('photos');request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error)})}
+    async function bingoPhoto(index){const db=await bingoDb();return new Promise((resolve,reject)=>{const request=db.transaction('photos','readonly').objectStore('photos').get(String(index));request.onsuccess=()=>resolve(request.result||null);request.onerror=()=>reject(request.error)})}
+    async function saveBingoPhoto(index,file){const db=await bingoDb();return new Promise((resolve,reject)=>{const request=db.transaction('photos','readwrite').objectStore('photos').put(file,String(index));request.onsuccess=()=>resolve();request.onerror=()=>reject(request.error)})}
+    async function clearBingoPhotos(){const db=await bingoDb();return new Promise((resolve,reject)=>{const request=db.transaction('photos','readwrite').objectStore('photos').clear();request.onsuccess=()=>resolve();request.onerror=()=>reject(request.error)})}
+    async function renderBingo(){bingoObjectUrls.splice(0).forEach(URL.revokeObjectURL);const saved=JSON.parse(localStorage.getItem('kyleYuriBingo')||'[]');const done=[...new Set([...saved,freeSpaceIndex])];const photos=await Promise.all(bingoPrompts.map((_,i)=>bingoPhoto(i).catch(()=>null)));const completed=done.filter(i=>i!==freeSpaceIndex).length;const progress=$('#bingoProgress');if(progress)progress.textContent=`${completed} of 24 found`;$('#bingoBoard').innerHTML=bingoPrompts.map((label,i)=>{const isFree=i===freeSpaceIndex;const photo=photos[i];const photoUrl=photo?URL.createObjectURL(photo):'';if(photoUrl)bingoObjectUrls.push(photoUrl);return `<button class="bingo-cell ${done.includes(i)?'done':''} ${photo?'has-photo':''} ${isFree?'free-space':''}" data-index="${i}" ${isFree?'disabled aria-disabled="true"':''} aria-pressed="${done.includes(i)}" aria-label="${isFree?'Free space':`Add or replace photo for ${escapeHTML(label)}`}">${photo?`<img src="${photoUrl}" alt="Your photo for ${escapeHTML(label)}">`:''}<span class="bingo-label">${isFree?'FREE<br>SPACE':escapeHTML(label)}</span>${isFree?'':`<span class="bingo-add">${photo?'Replace':'Add photo'}</span>`}</button>`}).join('');document.querySelectorAll('.bingo-cell:not(.free-space)').forEach(cell=>cell.addEventListener('click',()=>{activeBingoIndex=Number(cell.dataset.index);$('#bingoPhotoInput').click()}))}
+    function escapeHTML(text=''){return String(text).replace(/[&<>'"]/g,c=>({ '&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#039;','"':'&quot;' }[c]))}
+    function mediaHtml(item, cls=''){const source=escapeHTML(item.url);return item.type?.startsWith('video/')?`<video class="${cls}" src="${source}" controls playsinline preload="metadata"></video>`:`<img class="${cls}" src="${source}" alt="Memory uploaded by ${escapeHTML(item.uploader||'a guest')}">`}
+    async function saveToPhotos(){
+      const button=$('#downloadPhoto');
+      const url=button.dataset.url;
+      const filename=button.dataset.filename||'wedding-memory';
+      const declaredType=button.dataset.type||'';
+      if(!url)return;
+      const originalLabel=button.textContent;
+      button.disabled=true;
+      button.textContent='Preparing…';
+      try{
+        const response=await fetch(url,{mode:'cors'});
+        if(!response.ok)throw new Error('Could not fetch the memory');
+        const blob=await response.blob();
+        const type=blob.type||declaredType||'application/octet-stream';
+        const file=new File([blob],filename,{type});
+        if(navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){
+          await navigator.share({files:[file],title:'Kyle + Yuri wedding memory'});
+          return;
+        }
+        const objectUrl=URL.createObjectURL(blob);
+        const link=document.createElement('a');
+        link.href=objectUrl;
+        link.download=filename;
+        link.style.display='none';
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        setTimeout(()=>URL.revokeObjectURL(objectUrl),1200);
+        toast('Your download is ready. On iPhone, choose Save Image or Save Video from the share menu.');
+      }catch(error){
+        console.error(error);
+        toast('Could not prepare this file for Photos. Please try again.');
+      }finally{
+        button.disabled=false;
+        button.textContent=originalLabel;
+      }
+    }
+    function isKeeper(){return sessionStorage.getItem('kyleYuriKeeper')==='yes'}
+    function ownsMemory(item){return Boolean(currentUser?.id && item?.uploader_id===currentUser.id)}
+    function canDeleteMemory(item){return Boolean(currentUser?.id) && (isKeeper()||hasGuestAccess())}
+    function memoryCard(item,{deleted=false}={}){const removedBy=deleted?` · removed by <b>${escapeHTML(item.deleted_by||'Unknown guest')}</b>`:'';return `<article class="memory-card ${deleted?'deleted-card':''}"><button class="open-shared" data-open="${item.id}" style="border:0;padding:0;background:transparent;width:100%;display:block;text-align:left">${mediaHtml(item)}</button><div class="card-info"><p>Shared by <b>${escapeHTML(item.uploader||'A guest')}</b>${removedBy}</p></div></article>`}
+    function bindMemoryActions(scope=document){scope.querySelectorAll('[data-open]').forEach(btn=>btn.addEventListener('click',()=>openSharedMemory(btn.dataset.open)))}
+    function renderPublicGallery(){const grid=$('#publicMemoryGrid');if(!publicMemories.length){grid.innerHTML=`<div class="empty-memories">${hasSupabaseConfig?'No shared memories yet — be the first to add one.':'This is where everyone’s memories will appear together. Add the Supabase project details to connect the real-time gallery before guests arrive.'}</div>`;return}grid.innerHTML=publicMemories.map(item=>memoryCard(item)).join('');bindMemoryActions(grid)}
+    function renderGuestMemories(){const items=publicMemories.filter(ownsMemory);const grid=$('#guestMemoryStrip');grid.innerHTML=items.length?items.map(item=>memoryCard(item)).join(''):'<p class="upload-note">Your shared memories will collect here.</p>';bindMemoryActions(grid)}
+    function renderDeletedMemories(items=[]){const grid=$('#deletedMemoryGrid');if(!grid)return;grid.innerHTML=items.length?items.map(item=>memoryCard(item,{deleted:true})).join(''):'<div class="empty-memories">No deleted memories yet.</div>';bindMemoryActions(grid)}
+    
+function renderHostDownloadGallery(){
+      const grid=$('#hostDownloadGrid'); const count=$('#hostSelectionCount');
+      if(!grid||!count)return;
+      const visibleIds=new Set(publicMemories.map(item=>String(item.id)));
+      [...selectedHostMemoryIds].forEach(id=>{if(!visibleIds.has(String(id)))selectedHostMemoryIds.delete(id)});
+      count.textContent=`${selectedHostMemoryIds.size} selected`;
+      if(!publicMemories.length){grid.innerHTML='<div class="empty-memories">No shared memories yet.</div>';return}
+      grid.innerHTML=publicMemories.map(item=>{const id=String(item.id), selected=selectedHostMemoryIds.has(id);return `<button class="host-memory-choice ${selected?'selected':''}" type="button" data-host-select="${id}" aria-pressed="${selected}"><span class="choice-check"><span>✓</span></span>${mediaHtml(item)}<span class="choice-info">Shared by <b>${escapeHTML(item.uploader||'A guest')}</b></span></button>`}).join('');
+      grid.querySelectorAll('[data-host-select]').forEach(button=>button.addEventListener('click',()=>{const id=button.dataset.hostSelect;selectedHostMemoryIds.has(id)?selectedHostMemoryIds.delete(id):selectedHostMemoryIds.add(id);renderHostDownloadGallery()}));
+    }
+    async function saveSelectedHostMemories(){
+      const selected=publicMemories.filter(item=>selectedHostMemoryIds.has(String(item.id)));
+      if(!selected.length){toast('Choose at least one memory first.');return}
+      const button=$('#saveSelectedHostMemories'); const original=button.textContent; button.disabled=true; button.textContent='Preparing…';
+      try{
+        const files=[];
+        for(const item of selected){
+          const response=await fetch(item.url,{mode:'cors'});
+          if(!response.ok)throw new Error('Could not fetch a selected memory');
+          const blob=await response.blob();
+          files.push(new File([blob],item.file_name||item.fileName||'wedding-memory', {type:blob.type||item.type||'application/octet-stream'}));
+        }
+        if(navigator.share&&navigator.canShare&&navigator.canShare({files})){
+          await navigator.share({files,title:'Kyle + Yuri wedding memories'});
+          toast('Use the phone share sheet to save the selected memories.');
+          return;
+        }
+        for(const file of files){
+          const objectUrl=URL.createObjectURL(file); const link=document.createElement('a');
+          link.href=objectUrl; link.download=file.name; link.style.display='none'; document.body.appendChild(link); link.click(); link.remove();
+          setTimeout(()=>URL.revokeObjectURL(objectUrl),1800);
+          await new Promise(resolve=>setTimeout(resolve,300));
+        }
+        toast('The selected memories are downloading.');
+      }catch(error){console.error(error);toast('Could not prepare every selected memory. Please try again.')}
+      finally{button.disabled=false;button.textContent=original}
+    }
+    function setLightboxNav(){
+      const show=lightboxItems.length>1;
+      $('#prevPhoto').classList.toggle('hidden',!show);
+      $('#nextPhoto').classList.toggle('hidden',!show);
+    }
+    function showLightboxItem(){
+      const item=lightboxItems[lightboxIndex];
+      if(!item)return;
+      $('#fullMedia').innerHTML=mediaHtml(item);
+      const saveButton=$('#downloadPhoto');
+      saveButton.dataset.url=item.url;
+      saveButton.dataset.filename=item.file_name||item.fileName||'wedding-memory';
+      saveButton.dataset.type=item.type||'';
+      const removeButton=$('#removePhoto');
+      const canRemove=!item.is_deleted&&canDeleteMemory(item);
+      const isSomeoneElses=canRemove&&!isKeeper()&&!ownsMemory(item);
+      removeButton.classList.toggle('hidden',!canRemove);
+      removeButton.textContent=isSomeoneElses?'Remove someone else’s memory':'Remove from gallery';
+      removeButton.dataset.deleteId=canRemove?String(item.id):'';
+      removeButton.dataset.otherOwner=isSomeoneElses?'yes':'no';
+      setLightboxNav();
+    }
+    function openLightbox(items,startIndex=0){
+      lightboxItems=items.filter(Boolean);
+      lightboxIndex=Math.max(0,Math.min(startIndex,lightboxItems.length-1));
+      showLightboxItem();
+      openModal('photoModal');
+    }
+    function moveLightbox(step){
+      if(lightboxItems.length<2)return;
+      lightboxIndex=(lightboxIndex+step+lightboxItems.length)%lightboxItems.length;
+      showLightboxItem();
+    }
+    function openSharedMemory(id){
+      const stringId=String(id);
+      const source=publicMemories.some(x=>String(x.id)===stringId)?publicMemories:deletedMemories;
+      const index=source.findIndex(x=>String(x.id)===stringId);
+      if(index<0)return;
+      openLightbox(source,index);
+    }
+    async function loadMemories(){if(!supabase)return;const {data,error}=await supabase.from('wedding_memories').select('*').eq('is_deleted',false).order('created_at',{ascending:false});if(error){console.error(error);$('#syncState').classList.remove('live');$('#syncState span').textContent='Gallery permissions need setup';return}publicMemories=data||[];renderPublicGallery();renderGuestMemories();renderHostDownloadGallery()}
+    async function loadDeletedMemories(){
+      if(!supabase||!isKeeper())return;
+      const {data,error}=await supabase.rpc('list_deleted_wedding_memories',{p_passphrase:hostPassphrase});
+      if(error){
+        console.error(error);
+        deletedMemories=[];
+        renderDeletedMemories();
+        toast('The Keeper deleted-memory list needs the new Supabase setup. Run KEEPER_DELETED_MEMORIES_SETUP.sql once, then refresh.');
+        return;
+      }
+      deletedMemories=(data||[]).sort((a,b)=>new Date(b.deleted_at||0)-new Date(a.deleted_at||0));
+      renderDeletedMemories(deletedMemories);
+    }
+    async function ensureGuestSession(){const {data:{session}}=await supabase.auth.getSession();if(session?.user){currentUser=session.user;return currentUser}const {data,error}=await supabase.auth.signInAnonymously();if(error)throw error;currentUser=data.user;return currentUser}
+    function refreshGalleryFromServer(){loadMemories();if(isKeeper())loadDeletedMemories()}
+    function startGalleryFallback(){if(galleryPoller||!supabase)return;galleryPoller=window.setInterval(refreshGalleryFromServer,12000)}
+    function setGalleryState(label,isLive=false){$('#syncState').classList.toggle('live',isLive);$('#syncState span').textContent=label}
+    async function initSupabase(){if(!hasSupabaseConfig)return;try{const {createClient}=await import('https://esm.sh/@supabase/supabase-js@2');supabase=createClient(supabaseConfig.url,supabaseConfig.publishableKey);await ensureGuestSession();await loadMemories();startGalleryFallback();setGalleryState('Checking live gallery…',false);$('#hostGalleryStatus').textContent='Connected to the shared gallery. Checking for real-time updates now.';realtimeChannel=supabase.channel('wedding-memory-feed',{config:{broadcast:{self:false}}}).on('postgres_changes',{event:'*',schema:'public',table:'wedding_memories'},payload=>{console.info('Wedding gallery updated',payload.eventType);refreshGalleryFromServer()}).subscribe((status,error)=>{if(status==='SUBSCRIBED'){setGalleryState('Live gallery connected',true);$('#hostGalleryStatus').textContent='Live gallery is connected. Shared memories update as guests post.';return}if(status==='CHANNEL_ERROR'||status==='TIMED_OUT'||status==='CLOSED'){console.warn('Realtime channel unavailable',status,error);setGalleryState('Gallery syncing every few seconds',false);$('#hostGalleryStatus').textContent='Real-time is not available yet, so the gallery is checking for new memories every few seconds.'}})}catch(err){console.error(err);$('#syncState').classList.remove('live');$('#syncState span').textContent='Gallery connection error';toast('Supabase could not connect. Check the project details and setup steps.') }}
+    async function uploadFiles(files){const name=localStorage.getItem('kyleYuriGuestName')||'Guest';if(!files.length)return;if(!supabase){$('#uploadStatus').textContent='Shared uploads need the Supabase setup first.';toast('This website needs its real-time gallery connected before it can share with everyone.');return}$('#uploadStatus').textContent=`Sending ${files.length===1?'your memory':'your memories'} to the gallery…`;try{const user=await ensureGuestSession();for(const file of files){if(!file.type.startsWith('image/')&&!file.type.startsWith('video/'))throw new Error('Please choose a photo or video.');const safeName=file.name.replace(/[^a-zA-Z0-9._-]/g,'_');const path=`${user.id}/${Date.now()}-${crypto.randomUUID()}-${safeName}`;const {error:uploadError}=await supabase.storage.from(supabaseConfig.bucket).upload(path,file,{contentType:file.type||'application/octet-stream',upsert:false});if(uploadError)throw uploadError;const {data:urlData}=supabase.storage.from(supabaseConfig.bucket).getPublicUrl(path);const {error:insertError}=await supabase.from('wedding_memories').insert({uploader:name,uploader_id:user.id,url:urlData.publicUrl,type:file.type||'image/*',file_name:file.name,storage_path:path,is_deleted:false});if(insertError)throw insertError}$('#uploadStatus').textContent='Shared beautifully — everyone can see it now.';toast(`Your upload is now live for everyone, ${name}.`);await loadMemories()}catch(err){console.error(err);$('#uploadStatus').textContent='Upload did not finish. Please try again.';toast('The upload could not be shared. Check the Supabase table and storage policies.') }finally{$('#uploadInput').value=''}}
+    async function deleteMemory(id){
+      const item=publicMemories.find(x=>String(x.id)===String(id));
+      if(!item||!canDeleteMemory(item)||!supabase)return;
+      const belongsToSomeoneElse=!isKeeper()&&!ownsMemory(item);
+      const warning=belongsToSomeoneElse
+        ? `This memory was shared by ${item.uploader||'another guest'}. Removing it will take it out of the public gallery, and the Keeper’s Studio will record that you removed it. Continue?`
+        : 'Remove this memory from the wedding gallery? The Keeper’s Studio will record the removal.';
+      if(!window.confirm(warning))return;
+      const removerName=(isKeeper()?localStorage.getItem('kyleYuriKeeperName'):localStorage.getItem('kyleYuriGuestName'))||'A guest';
+      const {data,error}=await supabase.rpc('remove_wedding_memory',{p_memory_id:String(id),p_removed_by:removerName});
+      const changed=data===true || (Array.isArray(data)&&data.length>0);
+      if(error||!changed){
+        console.error(error||'No row was changed while removing memory.');
+        toast('Removal is not connected in Supabase yet. Run the new ALL_GUEST_REMOVAL_SETUP.sql once, then try again.');
+        return;
+      }
+      const deletedItem={...item,is_deleted:true,deleted_at:new Date().toISOString(),deleted_by:removerName,deleted_by_id:currentUser?.id||null};
+      publicMemories=publicMemories.filter(memory=>String(memory.id)!==String(id));
+      if(isKeeper())deletedMemories=[deletedItem,...deletedMemories];
+      renderPublicGallery();renderGuestMemories();renderHostDownloadGallery();if(isKeeper())renderDeletedMemories(deletedMemories);
+      toast(belongsToSomeoneElse?'The memory was removed and the Keeper’s Studio recorded the removal.':'Your memory was removed from the public gallery.');
+      refreshGalleryFromServer();
+    }
+    $('#guestBtn').addEventListener('click',openGuestPortal);$('#keeperBtn').addEventListener('click',()=>openModal('keeperModal'));$('#shareMemoryBtn').addEventListener('click',()=>{const saved=localStorage.getItem('kyleYuriGuestName');saved&&hasGuestAccess()?enterGuest():openGuestPortal()});$('#backToBingoBtn').addEventListener('click',()=>{if(!hasGuestAccess()){openGuestPortal();return}enterGuest();setTimeout(()=>$('#bingoAnchor').scrollIntoView({behavior:'smooth',block:'start'}),80)});document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',closeModals));document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)closeModals()}));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModals();if($('#photoModal').classList.contains('open')&&e.key==='ArrowLeft')moveLightbox(-1);if($('#photoModal').classList.contains('open')&&e.key==='ArrowRight')moveLightbox(1)});document.querySelectorAll('[data-home]').forEach(b=>b.addEventListener('click',enterWedding));
+    $('#guestForm').addEventListener('submit',e=>{e.preventDefault();const name=$('#guestName').value.trim();if(!name)return;if(!hasGuestAccess() && $('#guestCode').value!==guestPassphrase){toast('That wedding code is not quite right. Try again, friend.');$('#guestCode').select();return}localStorage.setItem('kyleYuriGuestAccess','yes');localStorage.setItem('kyleYuriGuestName',name);localStorage.setItem('kyleYuriLastRole','guest');$('#backToBingoBtn').classList.remove('hidden');closeModals();enterGuest()});$('#keeperForm').addEventListener('submit',e=>{e.preventDefault();const name=$('#keeperName').value.trim();if(!name){$('#keeperName').focus();return}if($('#keeperCode').value!==hostPassphrase){toast('That passphrase is not quite right. Try again, keeper.');$('#keeperCode').select();return}localStorage.setItem('kyleYuriKeeperName',name);sessionStorage.setItem('kyleYuriKeeper','yes');sessionStorage.removeItem('kyleYuriKeeperPending');closeModals();renderPublicGallery();enterHost()});$('#uploadInput').addEventListener('change',e=>uploadFiles([...e.target.files]));$('#bingoPhotoInput').addEventListener('change',async e=>{const file=e.target.files[0];if(!file||activeBingoIndex===null)return;if(!file.type.startsWith('image/')){toast('Please choose a photo for your bingo square.');return}await saveBingoPhoto(activeBingoIndex,file);const saved=JSON.parse(localStorage.getItem('kyleYuriBingo')||'[]');if(!saved.includes(activeBingoIndex)){saved.push(activeBingoIndex);localStorage.setItem('kyleYuriBingo',JSON.stringify(saved))}activeBingoIndex=null;e.target.value='';await renderBingo();toast('Your photo is tucked into the square.');});$('#resetBingo').addEventListener('click',async()=>{localStorage.removeItem('kyleYuriBingo');await clearBingoPhotos();await renderBingo();toast('A fresh photo hunt is ready.')});$('#refreshHostBtn').addEventListener('click',()=>{loadMemories();toast(hasSupabaseConfig?'The live gallery is refreshing.':'Supabase project details still need to be added.')});$('#deletedBtn').addEventListener('click',()=>{loadDeletedMemories();toast('Refreshing deleted memories.');});$('#selectAllHostMemories').addEventListener('click',()=>{publicMemories.forEach(item=>selectedHostMemoryIds.add(String(item.id)));renderHostDownloadGallery()});$('#clearHostMemories').addEventListener('click',()=>{selectedHostMemoryIds.clear();renderHostDownloadGallery()});$('#saveSelectedHostMemories').addEventListener('click',saveSelectedHostMemories);
+    $('#removePhoto').addEventListener('click',async()=>{const id=$('#removePhoto').dataset.deleteId;if(!id)return;closeModals();await deleteMemory(id)});
+    $('#downloadPhoto').addEventListener('click',saveToPhotos);
+    function staticGalleryItems(){return [...document.querySelectorAll('.photo')].map(btn=>({id:btn.dataset.src,url:btn.dataset.src,type:btn.dataset.type==='video'?'video/mp4':'image/jpeg',file_name:(btn.dataset.src||'wedding-photo.jpg').split('/').pop(),uploader:'Kyle + Yuri',is_deleted:false,static_photo:true}))}
+    document.querySelectorAll('.photo').forEach((btn,index)=>btn.addEventListener('click',()=>openLightbox(staticGalleryItems(),index)));
+    $('#prevPhoto').addEventListener('click',()=>moveLightbox(-1));
+    $('#nextPhoto').addEventListener('click',()=>moveLightbox(1));
+    renderBingo();renderPublicGallery();renderHostDownloadGallery();if(localStorage.getItem('kyleYuriGuestName')&&hasGuestAccess())$('#backToBingoBtn').classList.remove('hidden');restoreSavedExperience();initSupabase();
+  </script>
+</body>
+</html>
